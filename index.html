@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAL 9000 · Discovery One</title>
+<meta name="description" content="Onboard computer interface.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='9' fill='%23d81a06'/><circle cx='13' cy='13' r='2.5' fill='%23ffd9d2'/></svg>">
+</head>
+<body>
+
+<div class="rig">
+
+  <header class="hud">
+    <div class="hud__id">
+      <span class="hud__ship">Discovery One</span>
+      <span class="rule"></span>
+      <span class="hud__unit">HAL&nbsp;9000 — Heuristically Programmed Algorithmic Computer</span>
+    </div>
+    <div class="hud__meta">
+      <span class="tag" id="tag-audio" data-on="true">
+        <span class="tag__dot"></span><span id="tag-audio-text">Hum on</span>
+      </span>
+      <span class="tag tag--state" id="tag-state">Locked</span>
+    </div>
+  </header>
+
+  <div class="bay">
+    <div class="housing">
+      <div class="lens" id="lens"></div>
+    </div>
+    <p class="bay__caption" id="bay-caption">Sensor active</p>
+  </div>
+
+  <main class="log" id="log" role="log" aria-live="polite" aria-label="Conversation log" tabindex="-1"></main>
+
+  <form class="composer" id="composer" autocomplete="off">
+    <label class="composer__glyph" for="input" aria-hidden="true">&rsaquo;</label>
+    <input
+      id="input"
+      class="composer__input"
+      type="text"
+      name="message"
+      maxlength="240"
+      autocomplete="off"
+      autocorrect="off"
+      autocapitalize="off"
+      spellcheck="false"
+      aria-label="Message to HAL"
+      placeholder="type, then press Enter">
+    <span class="composer__send" aria-hidden="true">
+      <kbd class="key">Enter</kbd>
+    </span>
+  </form>
+
+  <p class="composer__note" id="composer-note" hidden>Input accepted in kind.</p>
+
+</div>
+
+<script src="assets/dialogue.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
